@@ -17,3 +17,6 @@ A frontend web application for generating and booking conference tickets, built 
 1. Clone or download the repository:
    ```bash
    git clone [https://github.com/Venkatesh-Web-dev01/Conference-ticket-generator.git](https://github.com/Venkatesh-Web-dev01/Conference-ticket-generator.git)
+
+
+## Styling & CSS (`styles.css`)
