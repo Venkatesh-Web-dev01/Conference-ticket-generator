@@ -20,3 +20,10 @@ A frontend web application for generating and booking conference tickets, built 
 
 
 ## Styling & CSS (`styles.css`)
+
+The visual layer uses CSS custom properties (variables), backdrop blur, and responsive rules anchored to the repository assets:
+
+- **Background & banner:** `BK-3.jpg` (full-viewport backdrop and ticket card texture) and `headimage.jpg` (header banner).
+- **Upload dropzone:** `cloudupload.png` / `cloudupload (1).png` with dashed border states and drag-over feedback.
+- **Responsive layout:** Switches the generated ticket card from a horizontal split to a stacked mobile layout below `540px`.
+
