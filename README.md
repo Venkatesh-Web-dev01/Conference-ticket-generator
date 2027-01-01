@@ -1,4 +1,4 @@
-# Conference-ticket-booking
+
 # Conference Ticket Booking
 
 A frontend web application for generating and booking conference tickets, built with vanilla HTML, CSS, and JavaScript.
